@@ -9,9 +9,9 @@ describe customers;
 insert into customers 
 (Customer_name,Contact,City)
 values
-('Ali','03219257651','Karachi'),
-('Abdul Rafay','03236962263','Lahore'),
-('Usman','03162240405','Islamabad');
+('Ali','0300222551','Karachi'),
+('Abdul Rafay','03558866','Lahore'),
+('Usman','095557766','Islamabad');
 select*from customers;
 select*from customers where City='Karachi';
 select*from customers order by Customer_name ASC;
@@ -45,9 +45,9 @@ update products set stock_quantity = stock_quantity-5 where product_id=1;
  insert into Sales
  (Product_id, Customer_id, Quantity, Sales_price, sale_date)
  values
- ('1','1','2','3000','7-12-26'),
- ('2','2','2','5000','7-12-26'),
- ('3','3','10','1000','7-12-26'),
+ ('1','1','2','3000','2026-12-7'),
+ ('2','2','2','5000','2026-12-7'),
+ ('3','3','10','1000','2026-12-7'),
  ('4','4','1','22000','7-12-26');
  select*from sales;
  select*from customers inner join sales on customers.customer_id=sales.customer_id;
